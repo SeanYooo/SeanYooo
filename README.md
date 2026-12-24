@@ -1,4 +1,4 @@
-# Hi, I'm Sean
+# Hi, I'm Sean!
 
 I'm a first-year BS Computer Science student at Ateneo de Manila University, working toward bioinformatics. I build things, then check whether they hold up.
 
