@@ -4,7 +4,7 @@ I'm a first-year BS Computer Science student at Ateneo de Manila University, wor
 
 **Looking for an internship or a research lab.** Remote or hybrid works best, and I'm based in Quezon City, Philippines.
 
-**[Portfolio](https://seanyooo.github.io/portfolio/)** · **[Resume (PDF)](https://seanyooo.github.io/portfolio/assets/Caguiwa_CV.pdf)** · **[LinkedIn](https://www.linkedin.com/in/sean-caguiwa)** · **[Email](mailto:sean.michael.caguiwa@student.ateneo.edu)**
+**[Portfolio](https://seancaguiwa.pages.dev/)** · **[Resume (PDF)](https://seancaguiwa.pages.dev/assets/Caguiwa_CV.pdf)** · **[LinkedIn](https://www.linkedin.com/in/sean-caguiwa)** · **[Email](mailto:sean.michael.caguiwa@student.ateneo.edu)**
 
 ## Selected work
 
@@ -31,9 +31,9 @@ I'm a first-year BS Computer Science student at Ateneo de Manila University, wor
 <p><sub>Python · AutoDock Vina · pandas</sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://seanyooo.github.io/photosynthesisbooth/"><img src="assets/booth.jpg" alt="The photobooth counting down, with illustrated flowers as test guests"></a>
+<a href="https://photosynthesisbooth.pages.dev/"><img src="assets/booth.jpg" alt="The photobooth counting down, with illustrated flowers as test guests"></a>
 <h3><a href="https://github.com/SeanYooo/photosynthesisbooth">PHOTOSYNTHESIS</a></h3>
-<p>A browser photobooth used at school events for two years. I led development on a team of 5. It made PHP 2,500 in profit on PHP 500 of materials. <a href="https://seanyooo.github.io/photosynthesisbooth/">Try it live</a>.</p>
+<p>A browser photobooth used at school events for two years. I led development on a team of 5. It made PHP 2,500 in profit on PHP 500 of materials. <a href="https://photosynthesisbooth.pages.dev/">Try it live</a>.</p>
 <p><sub>JavaScript · Canvas · MediaRecorder</sub></p>
 </td>
 </tr>
@@ -41,7 +41,7 @@ I'm a first-year BS Computer Science student at Ateneo de Manila University, wor
 
 ## How I work with AI
 
-AI writes most of my code, and all of the Lean. I decide what to build, set the rules, test the result, and fix what breaks. My [portfolio](https://seanyooo.github.io/portfolio/) says which part of each project was mine.
+AI writes most of my code, and all of the Lean. I decide what to build, set the rules, test the result, and fix what breaks. My [portfolio](https://seancaguiwa.pages.dev/) says which part of each project was mine.
 
 ## Tools
 
