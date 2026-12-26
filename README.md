@@ -4,7 +4,7 @@ I'm a first-year BS Computer Science student at Ateneo de Manila University, wor
 
 **Looking for an internship or a research lab.** Remote or hybrid works best, and I'm based in Quezon City, Philippines.
 
-**[Portfolio](https://seancaguiwa.pages.dev/)** · **[Resume (PDF)](https://seancaguiwa.pages.dev/assets/Caguiwa_CV.pdf)** · **[LinkedIn](https://www.linkedin.com/in/sean-caguiwa)** · **[Email](mailto:sean.michael.caguiwa@student.ateneo.edu)**
+**[Portfolio](https://visean.pages.dev/)** · **[Resume (PDF)](https://visean.pages.dev/assets/Caguiwa_CV.pdf)** · **[LinkedIn](https://www.linkedin.com/in/sean-caguiwa)** · **[Email](mailto:sean.michael.caguiwa@student.ateneo.edu)**
 
 ## Selected work
 
@@ -41,7 +41,7 @@ I'm a first-year BS Computer Science student at Ateneo de Manila University, wor
 
 ## How I work with AI
 
-AI writes most of my code, and all of the Lean. I decide what to build, set the rules, test the result, and fix what breaks. My [portfolio](https://seancaguiwa.pages.dev/) says which part of each project was mine.
+AI writes most of my code, and all of the Lean. I decide what to build, set the rules, test the result, and fix what breaks. My [portfolio](https://visean.pages.dev/) says which part of each project was mine.
 
 ## Tools
 
