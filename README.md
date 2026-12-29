@@ -7,11 +7,13 @@ I'm Sean, a first-year computer science student at Ateneo de Manila University, 
 
 [Email](mailto:sean.michael.caguiwa@student.ateneo.edu) · [Résumé](https://visean.pages.dev/assets/Caguiwa_CV.pdf) · [Portfolio](https://visean.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/sean-caguiwa)
 
+**Skills:** Python, JavaScript, HTML/CSS, Node.js, Git, GitHub Actions, AutoDock Vina. Java and SQL from class.
+
 I used to be a campus journalist. Newspapers print corrections, so I do too. Below, my first guess is crossed out or dashed, and orange is how it really went.
 
 <br>
 
-### ~~Anyone could repeat our docking.~~ One score in seven came back.
+### <sup>Docking rerun: repeating my own lupus study</sup><br>~~Anyone could repeat our docking.~~ One score in seven came back.
 
 <a href="https://github.com/SeanYooo/quercetin-sle">
 <picture>
@@ -26,7 +28,7 @@ In senior high I led a team of five that asked whether shallot skin was worth st
 
 <br>
 
-### ~~An 83 is an 83.~~ Sometimes it's 82.99999999999999.
+### <sup>Launo: a grade tracker for Obsidian</sup><br>~~An 83 is an 83.~~ Sometimes it's 82.99999999999999.
 
 <a href="https://github.com/SeanYooo/student-tracker">
 <picture>
@@ -41,7 +43,7 @@ In senior high I led a team of five that asked whether shallot skin was worth st
 
 <br>
 
-### ~~You can time a video by counting frames.~~ On a fast screen, that cut it short.
+### <sup>PHOTOSYNTHESIS: a browser photobooth</sup><br>~~You can time a video by counting frames.~~ On a fast screen, that cut it short.
 
 <a href="https://github.com/SeanYooo/photosynthesisbooth">
 <picture>
