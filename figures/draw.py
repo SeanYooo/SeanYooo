@@ -110,29 +110,6 @@ def cutoff(c):
         text("the cutoff", edge + 20, 134, 26, fill=c["guess"])[0]])
 
 
-def polygons(c):
-    out, r, cy, left = [], 62, 76, 8
-    for n in (4, 6, 8, 10, 12):
-        # As far as the pair can slide before another pair ends up more than 2 apart.
-        k = math.cos(2 * math.pi / n)
-        t = -k + math.sqrt(k * k + 3) - 1
-        h = lambda v: sum(v ** (2 * j) for j in range(n // 2))
-        while h(1 + t) * h(1 - t) <= h(1) ** 2:  # and the product has to have gone up
-            t *= 0.95
-        pts = [(math.cos(2 * math.pi * j / n), math.sin(2 * math.pi * j / n)) for j in range(n)]
-        new = [(px + (t if j in (0, n // 2) else 0), py) for j, (px, py) in enumerate(pts)]
-        assert max(math.dist(p, q) for p in new for q in new) <= 2 + 1e-9
-        cx = left + r
-        left = cx + (1 + t) * r + 24.5
-        d = lambda ps: "M" + "L".join(f"{cx + px * r:.1f} {cy + py * r:.1f}" for px, py in ps) + "Z"
-        out += [f'<path d="{d(pts)}" fill="none" stroke="{c["guess"]}" stroke-width="2.5" stroke-dasharray="5 5"/>',
-                f'<path d="{d(new)}" fill="none" stroke="{c["held"]}" stroke-width="3.5" stroke-linejoin="round"/>']
-        out += [circle(cx + new[j][0] * r, cy, 7, fill=c["held"]) for j in (0, n // 2)]
-        out.append(text(str(n), cx + t * r / 2, 176, 26, anchor="middle", fill=c["ink"])[0])
-    assert left - 24.5 + 7 <= W
-    return 186, "".join(out)
-
-
 def flower(x, y, s, face, body, stem):
     petals = "".join(circle(x + math.cos(a) * 13 * s, y + math.sin(a) * 13 * s, round(10 * s, 1), fill=body)
                      for a in [math.tau * j / 6 + .5 for j in range(6)])
@@ -162,7 +139,7 @@ def replay(c):
 
 
 if __name__ == "__main__":
-    for name, figure in dict(headline=headline, rerun=rerun, cutoff=cutoff, polygons=polygons, replay=replay).items():
+    for name, figure in dict(headline=headline, rerun=rerun, cutoff=cutoff, replay=replay).items():
         for theme, colors in THEMES.items():
             height, body = figure(colors)
             height += BELOW
