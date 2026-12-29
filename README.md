@@ -1,69 +1,70 @@
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/headline-dark.svg">
-  <img src="figures/headline-light.svg" width="100%" alt="I build things and they work. An editor's pencil has crossed out “and they work” and written in: then check whether they hold up.">
+  <img src="figures/headline-light.svg" width="100%" alt="I build things, then check whether they hold up.">
 </picture>
+</p>
 
-I'm Sean, a first-year computer science student at Ateneo de Manila University, working toward bioinformatics. **I'm looking for an internship or a research lab**, remote or hybrid. I'm a DOST-SEI scholar, and I finished senior high first of 981.
+I'm Sean, a first-year computer science student at Ateneo de Manila University, working toward bioinformatics. I'm a DOST-SEI scholar, and I finished senior high first of 981.
+
+**I'm looking for an internship or a research lab.** Remote or hybrid, based in Quezon City, Philippines.
 
 [Email](mailto:sean.michael.caguiwa@student.ateneo.edu) · [Résumé](https://visean.pages.dev/assets/Caguiwa_CV.pdf) · [Portfolio](https://visean.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/sean-caguiwa)
 
-**Skills:** Python, JavaScript, HTML/CSS, Node.js, Git, GitHub Actions, AutoDock Vina. Java and SQL from class.
+**Skills:** Python (pandas), JavaScript, HTML/CSS, Node.js, Git, GitHub Actions, AutoDock Vina. Java and SQL from class.
 
-I used to be a campus journalist. Newspapers print corrections, so I do too. Below, my first guess is crossed out or dashed, and orange is how it really went.
+## Launo, a grade tracker for Obsidian
 
-<br>
+<p>
+<a href="https://github.com/SeanYooo/student-tracker">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/launo-dark.png">
+  <img src="figures/launo-light.png" width="100%" alt="Launo showing a sample course: a 1.75 so far, a bar of what's earned, still open and missed, and the average needed on what's left to reach a 1.50.">
+</picture>
+</a>
+</p>
 
-### <sup>Docking rerun: repeating my own lupus study</sup><br>~~Anyone could repeat our docking.~~ One score in seven came back.
+<sub>A sample course, on a scale where 1.00 is the best grade.</sub>
 
+I made [Launo](https://github.com/SeanYooo/student-tracker) after finding out my grades when they were already final. It tells you what you need on the work that's left, and it's free in Obsidian's plugin directory.
+
+The first version had a bug that could let an old copy on a phone rewrite grades on every device. I found it and redesigned how settings are stored. Now, if the settings and your grades disagree, it stops instead of guessing. More than 1,100 automated checks run on every pull request.
+
+JavaScript, Node.js · [Try the quick version in your browser](https://visean.pages.dev/launo/)
+
+## Rechecking my own research
+
+<p>
 <a href="https://github.com/SeanYooo/quercetin-sle">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/rerun-dark.svg">
-  <img src="figures/rerun-light.svg" width="100%" alt="Seven docking scores, as reported in 2025 and as rerun in 2026. Only MCL-1 lands where it was reported. The label NRF2 is crossed out and corrected to KEAP1.">
+  <img src="figures/rerun-light.svg" width="100%" alt="Seven predicted binding scores, as reported in 2025 and as rerun in 2026. Only MCL-1 lands where it was reported. The label NRF2 is crossed out and corrected to KEAP1.">
 </picture>
 </a>
+</p>
 
-In senior high I led a team of five that asked whether shallot skin was worth studying for lupus, and we placed first in Life Science at our division science fair. A year later I [reran the docking](https://github.com/SeanYooo/quercetin-sle), 120 logged runs from public files. We had never recorded which part of each protein we searched, so nobody could check that table, including us.
+In senior high I led a team of five that tested whether shallot skin was worth studying for lupus. We placed first in Life Science at our division science fair. I ran the docking, which predicts how strongly a molecule holds on to a protein.
 
-<sub>Python, AutoDock Vina · [The box we never wrote down](https://visean.pages.dev/writing/the-box-we-never-wrote-down/), a 3-minute read</sub>
+A year later I [ran it again](https://github.com/SeanYooo/quercetin-sle) from public files, 120 runs with fixed seeds. **One score in seven came back.** One protein was simply mislabeled: what we called NRF2 was a second piece of KEAP1. For the rest, we had never recorded where on each protein we searched. That doesn't prove our conclusions wrong, but nobody could check the scores from what we wrote. Now every run writes its own log.
 
-<br>
+Python, AutoDock Vina · [The box we never wrote down](https://visean.pages.dev/writing/the-box-we-never-wrote-down/), a 3-minute read
 
-### <sup>Launo: a grade tracker for Obsidian</sup><br>~~An 83 is an 83.~~ Sometimes it's 82.99999999999999.
+## PHOTOSYNTHESIS, a photobooth in the browser
 
-<a href="https://github.com/SeanYooo/student-tracker">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="figures/cutoff-dark.svg">
-  <img src="figures/cutoff-light.svg" width="100%" alt="82.99999999999999 sits just left of a cutoff line, on the side of the grade below. A dashed 83 sits on the right.">
-</picture>
-</a>
-
-[Launo](https://github.com/SeanYooo/student-tracker) is the grade tracker I made after finding out my grades when they were already final. It tells you what you need on the work that's left. That tiny gap could cost someone a grade, so it's fixed, and over 1,100 checks run on the rest. It's free in Obsidian's plugin directory.
-
-<sub>JavaScript, Node.js, no dependencies · [Try the quick version in your browser](https://visean.pages.dev/launo/)</sub>
-
-<br>
-
-### <sup>PHOTOSYNTHESIS: a browser photobooth</sup><br>~~You can time a video by counting frames.~~ On a fast screen, that cut it short.
-
+<p>
 <a href="https://github.com/SeanYooo/photosynthesisbooth">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="figures/replay-dark.svg">
-  <img src="figures/replay-light.svg" width="100%" alt="A sketch of a strip of eight video frames. Two potted flowers pose in the first four. The last four are empty dashed outlines.">
-</picture>
+<img src="figures/booth.jpg" width="100%" alt="The photobooth counting down to its second shot, with two illustrated flowers standing in for guests.">
 </a>
+</p>
 
-[PHOTOSYNTHESIS](https://github.com/SeanYooo/photosynthesisbooth) is a photobooth that only needs a laptop and a webcam. I led development on a team of five. It turned ₱500 of materials into ₱2,500 in profit, and it has been at school events for two years.
+All [the booth](https://github.com/SeanYooo/photosynthesisbooth) needs is a laptop and a webcam. Guests leave with a printed strip and a moving one on their phone. I led development on a team of five, setting the features and testing it on laptops and phones.
 
-<sub>JavaScript, Canvas, MediaRecorder · [Step into the booth](https://photosynthesisbooth.pages.dev/), it asks for your camera</sub>
+We made it to sell for a class, where ₱500 of materials became ₱2,500 in profit. It has been at school events for two years, and the next batch ran it after we graduated.
 
-<br>
+JavaScript, Canvas, MediaRecorder · [Step into the booth](https://photosynthesisbooth.pages.dev/), it asks for your camera
 
-### Still open
+## How I work
 
-- We reported −10.1 for S100A8. My rerun gives −6.49, even searching the whole protein. What happened?
-- How much better than a regular polygon can you do? [This proof](https://github.com/SeanYooo/erdos1045-even) only shows that it can be beaten.
-- How do you test a photobooth without a crowd?
+I decide what to build, set the rules, test the result, and fix what breaks. AI tools write most of the code, and [my site](https://visean.pages.dev/projects/) says which part of each project was mine.
 
-If you know the answer to one, [I'd like to hear it](mailto:sean.michael.caguiwa@student.ateneo.edu).
-
-<sub>I use AI tools for most of the code, and they wrote that proof. The questions, the rules and the testing are mine, and [my site](https://visean.pages.dev/projects/) says which part of each project I did. Away from the screen, I play guitar and bass.</sub>
+I used to be a campus journalist. Newspapers print corrections, so [I do too](https://visean.pages.dev/corrections/). Away from the screen, I play guitar and bass.
