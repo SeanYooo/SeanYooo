@@ -74,7 +74,7 @@ SCORES = [("MCL-1", -8.2, -8.13), ("IL-22", -8.4, -6.77), ("KEAP1", -9.5, -7.80)
 
 def rerun(c):
     x = lambda v: 262 + (-v - 4.4) / (10.3 - 4.4) * 545
-    out, top, step = [], 80, 50
+    out, top, step = [], 70, 41
     for i, (name, reported, again) in enumerate(SCORES):
         y = top + i * step
         wrong = name == "NRF2"
@@ -90,7 +90,7 @@ def rerun(c):
                 circle(hx, y, 7.5, fill=c["held"])]
     out.append(text("reported in 2025", x(-10.3) + 12, 30, 29, anchor="end", fill=c["guess"])[0])
     out.append(text("rerun in 2026", x(-4.6) - 8, 30, 29, fill=c["held"])[0])
-    foot = top + 6 * step + 56
+    foot = top + 6 * step + 48
     out.append(text("further right is a stronger prediction", x(-10.3) + 12, foot, 28, anchor="end", fill=c["guess"])[0])
     return foot + 10, "".join(out)
 
