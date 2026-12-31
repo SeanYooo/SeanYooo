@@ -25,7 +25,7 @@ I made **[Launo](https://github.com/SeanYooo/student-tracker)** after finding ou
 <img src="figures/cards.webp" width="600" alt="Five blue cards from the game, Aquira, Takiru, Levi, Demi and Omi, each with its name in Baybayin above the English lettering.">
 </p>
 
-I wrote this two-player game for my first programming course. It runs in the console or in a Swing window, and both share the same rules code. I also designed the cards in Photoshop, with each name in Baybayin, a precolonial Filipino script.
+I wrote [this two-player game](https://github.com/SeanYooo/CardGame) for my first programming course. It runs in the console or in a Swing window, and both share the same rules code. I also designed the cards in Photoshop, with each name in Baybayin, a precolonial Filipino script.
 
 ### I reran my own study, and one score in seven came back
 
